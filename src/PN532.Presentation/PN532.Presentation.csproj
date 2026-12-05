@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- UI-framework-neutral presentation logic shared by every shell; must not reference WPF or WinForms. -->
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PN532.Contracts\PN532.Contracts.csproj" />
+    <ProjectReference Include="..\PN532.Core\PN532.Core.csproj" />
+  </ItemGroup>
+
+</Project>

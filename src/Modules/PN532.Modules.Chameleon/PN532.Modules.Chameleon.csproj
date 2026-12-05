@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Feature modules carry no UI so any shell can present them. -->
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <AssemblyAttribute Include="System.Runtime.CompilerServices.InternalsVisibleTo">
+      <_Parameter1>PN532.Tests</_Parameter1>
+    </AssemblyAttribute>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Crapto1Sharp" Version="2.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\PN532.Contracts\PN532.Contracts.csproj" />
+    <ProjectReference Include="..\..\PN532.Core\PN532.Core.csproj" />
+    <ProjectReference Include="..\..\PN532.Platform\PN532.Platform.csproj" />
+  </ItemGroup>
+
+</Project>

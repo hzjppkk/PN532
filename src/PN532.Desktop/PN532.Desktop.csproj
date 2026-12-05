@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Composition root: loads modules, then runs the shell selected in settings. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows10.0.19041.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>PN532</AssemblyName>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(IncludeChameleon)' == ''">
+    <IncludeChameleon>true</IncludeChameleon>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(IncludeChameleon)' == 'true'">
+    <DefineConstants>$(DefineConstants);CHAMELEON</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PN532.Contracts\PN532.Contracts.csproj" />
+    <ProjectReference Include="..\PN532.Core\PN532.Core.csproj" />
+    <ProjectReference Include="..\PN532.Platform\PN532.Platform.csproj" />
+    <ProjectReference Include="..\Modules\PN532.Modules.Reader\PN532.Modules.Reader.csproj" />
+    <ProjectReference Include="..\Modules\PN532.Modules.Chameleon\PN532.Modules.Chameleon.csproj" Condition="'$(IncludeChameleon)' == 'true'" />
+    <ProjectReference Include="..\Shells\PN532.Shell.Modern\PN532.Shell.Modern.csproj" />
+  </ItemGroup>
+
+</Project>

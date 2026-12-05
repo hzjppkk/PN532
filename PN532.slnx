@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="src/Modules/PN532.Modules.Chameleon/PN532.Modules.Chameleon.csproj" />
+  <Project Path="src/Modules/PN532.Modules.Reader/PN532.Modules.Reader.csproj" />
+  <Project Path="src/PN532.Contracts/PN532.Contracts.csproj" />
+  <Project Path="src/PN532.Core/PN532.Core.csproj" />
+  <Project Path="src/PN532.Desktop/PN532.Desktop.csproj" />
+  <Project Path="src/PN532.Platform/PN532.Platform.csproj" />
+  <Project Path="src/PN532.Presentation/PN532.Presentation.csproj" />
+  <Project Path="src/Shells/PN532.Shell.Modern/PN532.Shell.Modern.csproj" />
+  <Project Path="tests/PN532.Tests/PN532.Tests.csproj" />
+</Solution>

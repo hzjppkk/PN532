@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0-windows10.0.19041.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <IsPackable>false</IsPackable>
+    <SatelliteResourceLanguages>none</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Crapto1Sharp" Version="2.0.1" />
+    <PackageReference Include="MSTest" Version="4.5.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\PN532.Core\PN532.Core.csproj" />
+    <ProjectReference Include="..\..\src\PN532.Platform\PN532.Platform.csproj" />
+    <ProjectReference Include="..\..\src\PN532.Presentation\PN532.Presentation.csproj" />
+    <ProjectReference Include="..\..\src\PN532.Desktop\PN532.Desktop.csproj" />
+    <ProjectReference Include="..\..\src\Modules\PN532.Modules.Reader\PN532.Modules.Reader.csproj" />
+    <ProjectReference Include="..\..\src\Modules\PN532.Modules.Chameleon\PN532.Modules.Chameleon.csproj" />
+  </ItemGroup>
+
+</Project>

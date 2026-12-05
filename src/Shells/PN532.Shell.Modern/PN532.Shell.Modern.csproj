@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\PN532.Contracts\PN532.Contracts.csproj" />
+    <ProjectReference Include="..\..\PN532.Core\PN532.Core.csproj" />
+    <ProjectReference Include="..\..\PN532.Platform\PN532.Platform.csproj" />
+    <ProjectReference Include="..\..\PN532.Presentation\PN532.Presentation.csproj" />
+  </ItemGroup>
+
+</Project>
